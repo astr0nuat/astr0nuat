@@ -8,12 +8,6 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=phdbuilds&theme=tokyo-night&area=true&hide_border=true" height="150" alt="activity-graph graph"  />
-</div>
-
-###
-
-<div align="center">
   <a href="https://www.youtube.com/@spacevoyagerclub" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
   </a>
