@@ -49,7 +49,7 @@
 
 ###
 
-<p align="center">🔭 Always looking up<br>📚 Always learning<br>🌱 Always growing<br><br>WGU Cybersecurity</p>
+<p align="center">🔭 Always looking up<br>📚 Always learning<br>🌱 Always growing<br><br>sysadmin (Linux / DevOps)</p>
 
 ###
 
