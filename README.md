@@ -8,7 +8,7 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=phdbuilds&theme=tokyo-night&area=true&hide_border=true" height="150" alt="activity-graph graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=astr0nuat&theme=tokyo-night&area=true&hide_border=true" height="150" alt="activity-graph graph"  />
 </div>
 
 ###
@@ -35,9 +35,9 @@
 ###
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/phdbuilds/phdbuilds/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/phdbuilds/phdbuilds/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/phdbuilds/phdbuilds/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/astr0nuat/astr0nuat/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/astr0nuat/astr0nuat/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/astr0nuat/astr0nuat/output/github-snake.svg" />
 </picture>
 
 ###
