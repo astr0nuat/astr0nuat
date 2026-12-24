@@ -8,14 +8,11 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=astr0nuat&theme=tokyo-night&area=true&hide_border=true" height="150" alt="activity-graph graph"  />
-</div>
-
-###
-
-<div align="center">
   <a href="https://www.youtube.com/@spacevoyagerclub" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+  </a>
+  <a href="https://www.linkedin.com/in/blnorris777/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
   </a>
   <a href="https://linktr.ee/phdbuilds" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Linktree&logo=linktree&label=&color=1de9b6&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linktree logo"  />
@@ -46,7 +43,7 @@
 
 ###
 
-<p align="center">🔭 Always looking up<br>📚 Always learning<br>🌱 Always growing<br><br>WGU Cybersecurity</p>
+<p align="center">🔭 Always looking up<br>📚 Always learning<br>🌱 Always growing<br><br>sysadmin (Linux / DevOps)</p>
 
 ###
 
